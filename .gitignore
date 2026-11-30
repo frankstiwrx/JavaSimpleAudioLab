@@ -1,0 +1,4 @@
+# Variáveis para não enviar
+
+target/
+.idea
